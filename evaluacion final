@@ -1,0 +1,52 @@
+# ==================================================
+# Estudiante: Jeison Camelo Mejia
+# Curso: Fundamentos de Programación — 213022
+# Fecha: 02 de diciembre de 2026
+# Fase 5 - Evaluación Final POA — Problema 5
+# ==================================================
+
+# ==============================================
+# Función: Calcular total de horas semanales
+# ==============================================
+def calcular_total_horas(horas):
+    return sum(horas)
+
+# ==============================================
+# Función: Clasificar la jornada laboral
+# ==============================================
+def clasificar_jornada(total_horas):
+    if total_horas > 40:
+        return "Sobretiempo"
+    else:
+        return "Horario estándar"
+
+# ==============================================
+# Matriz de datos: [Nombre, Lunes, Martes, Miércoles, Jueves, Viernes]
+# ==============================================
+recursos = [
+    ["Carlos Pérez", 8, 9, 8, 8, 8],
+    ["María Gómez", 7, 7, 8, 7, 6],
+    ["Luis Rodríguez", 10, 9, 8, 9, 8],
+    ["Ana Martínez", 8, 8, 8, 8, 9]
+]
+
+# ==============================================
+# Salida de resultados
+# ==============================================
+print("=" * 55)
+print("Estudiante: Jeison Camelo Mejia")
+print("Curso: Fundamentos de Programación — 213022")
+print("Fecha: 20 de noviembre de 2026")
+print("=" * 55)
+print(f"{'Recurso':<20} {'Total Horas':<12} {'Clasificación'}")
+print("=" * 55)
+
+for persona in recursos:
+    nombre = persona[0]
+    horas_semanales = persona[1:]
+    total = calcular_total_horas(horas_semanales)
+    clasificacion = clasificar_jornada(total)
+    print(f"{nombre:<20} {total:<12} {clasificacion}")
+
+print("=" * 55)
+
